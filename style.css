@@ -1,0 +1,54 @@
+body {
+  background-color: beige;
+  color: olive;
+}
+
+header {
+  padding: 10px;
+  margin: 10px;
+  border: 2px solid brown;
+  border-radius: 35px;
+}
+
+header li {
+  list-style: none;
+  display: inline-block;
+  margin-left: 5px;
+}
+
+header li a {
+  color: olive;
+  text-decoration: none;
+}
+
+h1,
+p {
+  text-align: center;
+  margin: 10px auto;
+}
+
+iframe {
+  display: block;
+  margin: auto;
+  width: 75%;
+  height: 600px;
+  padding: 10px;
+
+  border: 2px solid brown;
+}
+
+table {
+  padding: 5px;
+  border: 2px solid olive;
+  margin: auto;
+  width: 400px;
+  height: 250px;
+}
+
+td,
+th {
+  background-color: sandybrown;
+  color: white;
+  text-align: center;
+  border: 2px solid brown;
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration</title>
+    <link rel="stylesheet" href="style2.css" />
+  </head>
+  <body>
+    <h1>Prepare Your Next Trip with me</h1>
+    <form action="">
+      <div>
+        <label for="name">Full Name</label>
+        <input type="text" required />
+      </div>
+
+      <div>
+        <label for="email">Email</label>
+        <input type="email" placeholder="ex:johdoe@gmail.com" required />
+      </div>
+    </form>
+
+    <div>
+      <label for="phone">Phone Number</label>
+      <input type="tel" min="8" max="15" />
+    </div>
+
+    <div>
+      <label for="">Gender</label>
+
+      <div>
+        <label for="gender">Male</label>
+        <input type="radio" name="gender" />
+      </div>
+
+      <div>
+        <label for="name">Female</label>
+        <input type="radio" name="gender" />
+      </div>
+    </div>
+
+    <div>
+      <label for="arriving_date">Arriving Date</label>
+      <input type="date" />
+    </div>
+
+    <div>
+      <label for="pic">Profile Picture</label>
+      <input type="file" required />
+    </div>
+
+    <div>
+      <label for="visa">VISA</label>
+      <input type="file" />
+    </div>
+    <div>
+      <label for="services"
+        >What are the services you want for the next trip?</label
+      >
+
+      <input type="checkbox" name="" id="" multiple />
+      <label for="">Airline tickets</label>
+      <input type="checkbox" name="" id="" multiple />
+      <label for="">Rental cars</label>
+      <input type="checkbox" name="" id="" multiple />
+      <label for="">Hotel accomodation</label>
+    </div>
+
+    <div>
+      <label for="name">Where do you want to go next time?</label>
+      <select name="city" id="" multiple>
+        <option value="cairo">Cairo</option>
+        <option value="hurgada">Hurgada</option>
+        <option value="alex">Alexandria</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="">Any comment?</label>
+      <textarea name="" id=""></textarea>
+    </div>
+
+    <input type="submit" value="submit" />
+  </body>
+</html>
